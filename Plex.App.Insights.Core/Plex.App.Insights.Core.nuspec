@@ -18,11 +18,13 @@
 		<requireLicenseAcceptance>true</requireLicenseAcceptance>
 		<description>A .NET 8 library that provides a single-call extension method to wire up OpenTelemetry-based Application Insights telemetry (traces and metrics) for ASP.NET Core applications with cloud role naming and SQL command capture support.</description>
 		<readme>README.md</readme>
+		<icon>icon.png</icon>
 		<releaseNotes>$releasenotes$</releaseNotes>
 	</metadata>
 	<files>
 		<file src="..\LICENSE.md" target="LICENSE.md" />
 		<file src="..\README.md" target="README.md" />
+		<file src="..\docs\images\plex-app-insight-icon.png" target="icon.png" />
 		<!-- Include other necessary files -->
 	</files>
 </package>

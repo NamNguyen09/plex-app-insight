@@ -1,3 +1,5 @@
+![plex-studio](https://raw.githubusercontent.com/NamNguyen09/plex-assets/master/images/plex-studio-logo.svg)
+
 # Plex.App.Insights.Core
 
 A .NET 8 library that provides a single-call extension method to wire up OpenTelemetry-based Application Insights telemetry (traces and metrics) for ASP.NET Core applications.
@@ -84,4 +86,4 @@ If `APPLICATIONINSIGHTS_CONNECTION_STRING` is not set, the method is a no-op —
 
 ## License
 
-[Plex-Solution Community Source-Available License](LICENSE.md) — free for non-commercial use only.
+Licensed under the [Apache License, Version 2.0](LICENSE.md).
