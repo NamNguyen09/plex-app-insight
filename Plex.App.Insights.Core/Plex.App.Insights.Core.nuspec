@@ -14,8 +14,8 @@
 		<authors>Tom Lee</authors>
 		<owners>Tom Lee</owners>
 		<projectUrl>https://github.com/NamNguyen09/plex-app-insight</projectUrl>
-		<license type="file">LICENSE.md</license>
-		<requireLicenseAcceptance>true</requireLicenseAcceptance>
+		<license type="expression">Apache-2.0</license>
+		<requireLicenseAcceptance>false</requireLicenseAcceptance>
 		<description>A .NET 8 library that provides a single-call extension method to wire up OpenTelemetry-based Application Insights telemetry (traces and metrics) for ASP.NET Core applications with cloud role naming and SQL command capture support.</description>
 		<readme>README.md</readme>
 		<icon>icon.png</icon>
